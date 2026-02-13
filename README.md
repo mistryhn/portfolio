@@ -1,6 +1,6 @@
 # 🚀 Hiren Mistry - Portfolio
 
-https://google.com
+https://devhnm.xyz
 <!-- TODO: update link here -->
 
 A bold, modern portfolio website built with NeoBrutalism design principles.
@@ -57,7 +57,7 @@ portfolio/
 └── README.md          # This file
 ```
 
-## 🚀 Deployment Options for google.com
+## 🚀 Deployment Options for devhnm.xyz
 
 ### Option 1: Cloudflare Pages (RECOMMENDED - FREE)
 
@@ -89,7 +89,7 @@ Cloudflare Pages is perfect since your domain is already on Cloudflare!
 3. **Add Custom Domain**
    - In Cloudflare Pages → Your project → Custom domains
    - Click "Set up a custom domain"
-   - Enter: `google.com`
+   - Enter: `devhnm.xyz`
    - Cloudflare will automatically configure DNS
    - ✅ Done! Your site will be live in minutes
 
@@ -110,7 +110,7 @@ Cloudflare Pages is perfect since your domain is already on Cloudflare!
 2. Push your portfolio files
 3. Go to Settings → Pages
 4. Source: Deploy from branch `main`
-5. Custom domain: `google.com`
+5. Custom domain: `devhnm.xyz`
 6. Add CNAME record in Cloudflare DNS:
    ```
    CNAME  @  mist-hnm.github.io
@@ -130,7 +130,7 @@ Cloudflare Pages is perfect since your domain is already on Cloudflare!
 1. Push code to GitHub
 2. Go to [vercel.com](https://vercel.com)
 3. Import your repository
-4. Add custom domain: `google.com`
+4. Add custom domain: `devhnm.xyz`
 5. Update Cloudflare DNS with Vercel's nameservers
 
 **Benefits:**

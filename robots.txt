@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://google.com/sitemap.xml 
+Sitemap: https://devhnm.xyz/sitemap.xml 
 
 

@@ -61,4 +61,4 @@ After deployment, test the preview:
 - **LinkedIn**: https://www.linkedin.com/post-inspector/
 - **Facebook**: https://developers.facebook.com/tools/debug/
 
-Just paste: `https://google.com/`
+Just paste: `https://devhnm.xyz/`

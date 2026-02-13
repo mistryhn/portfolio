@@ -2,7 +2,7 @@
 
 ## 🎯 Your Mission: Get Your Portfolio Live
 
-Your portfolio is ready! Here's the fastest path to `google.com`:
+Your portfolio is ready! Here's the fastest path to `devhnm.xyz`:
 
 ---
 
@@ -48,7 +48,7 @@ git push -u origin main
 ### 4️⃣ Add Your Domain (1 min)
 1. In your Cloudflare Pages project
 2. "Custom domains" → "Set up a custom domain"
-3. Enter: `google.com`
+3. Enter: `devhnm.xyz`
 4. Click "Continue" → "Activate domain"
 5. Done! 🎉
 
@@ -57,7 +57,7 @@ git push -u origin main
 ## ✅ Success!
 
 Your portfolio should now be live at:
-**https://google.com**
+**https://devhnm.xyz**
 
 ---
 

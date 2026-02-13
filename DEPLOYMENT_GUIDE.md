@@ -1,4 +1,4 @@
-# 🚀 Quick Deployment Guide to google.com
+# 🚀 Quick Deployment Guide to devhnm.xyz
 
 ## ✅ What You Have
 
@@ -11,7 +11,7 @@
 
 ## 🎯 RECOMMENDED: Cloudflare Pages (100% FREE)
 
-Since your domain `google.com` is already on Cloudflare, this is the easiest option!
+Since your domain `devhnm.xyz` is already on Cloudflare, this is the easiest option!
 
 ### Step 1: Create GitHub Repository
 
@@ -65,7 +65,7 @@ git push -u origin main
 1. **In Cloudflare Pages Project**
    - Go to your project → "Custom domains"
    - Click "Set up a custom domain"
-   - Enter: `google.com`
+   - Enter: `devhnm.xyz`
    - Click "Continue"
 
 2. **DNS Configuration**
@@ -74,7 +74,7 @@ git push -u origin main
    - Click "Activate domain"
 
 3. **Done! 🎉**
-   - Your site will be live at `https://google.com`
+   - Your site will be live at `https://devhnm.xyz`
    - HTTPS is automatic
    - Changes push automatically when you update GitHub
 
